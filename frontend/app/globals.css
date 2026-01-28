@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --navy-900: #1a365d;
+  --gold-500: #c9a227;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #f8fafc;
+}
+
+/* Premium Button Styles */
+.btn-primary {
+  @apply bg-gradient-to-r from-gold-500 to-gold-600 text-navy-900 font-semibold py-3 px-6 rounded-lg 
+         shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200
+         focus:outline-none focus:ring-2 focus:ring-gold-500 focus:ring-offset-2;
+}
+
+.btn-secondary {
+  @apply bg-navy-900 text-white font-semibold py-3 px-6 rounded-lg 
+         shadow-lg hover:bg-navy-800 hover:shadow-xl transform hover:-translate-y-0.5 
+         transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-navy-500 focus:ring-offset-2;
+}
+
+/* Card Styles */
+.card {
+  @apply bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden;
+}
+
+.card-hover {
+  @apply hover:shadow-xl hover:border-gold-200 transition-all duration-300;
+}
+
+/* Input Styles */
+.input-field {
+  @apply w-full px-4 py-3 rounded-lg border border-gray-300 bg-white
+         focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 focus:outline-none
+         transition-all duration-200 text-gray-900 placeholder-gray-400;
+}
+
+.input-label {
+  @apply block text-sm font-medium text-gray-700 mb-2;
+}
+
+/* Sidebar Styles */
+.sidebar-link {
+  @apply flex items-center gap-3 px-4 py-3 rounded-xl text-gray-300 
+         hover:bg-white/10 hover:text-white transition-all duration-200;
+}
+
+.sidebar-link.active {
+  @apply bg-gold-500/20 text-gold-400 border-l-4 border-gold-500;
+}
+
+/* Stats Card Animation */
+.stats-card {
+  @apply relative overflow-hidden;
+}
+
+.stats-card::before {
+  content: '';
+  @apply absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-white/10 to-transparent 
+         rounded-full -translate-y-1/2 translate-x-1/2;
+}
+
+/* Glassmorphism effect */
+.glass {
+  @apply bg-white/80 backdrop-blur-lg border border-white/20;
+}
+
+/* Verification Badge */
+.badge-valid {
+  @apply inline-flex items-center gap-2 px-4 py-2 rounded-full 
+         bg-green-100 text-green-700 font-semibold;
+}
+
+.badge-invalid {
+  @apply inline-flex items-center gap-2 px-4 py-2 rounded-full 
+         bg-red-100 text-red-700 font-semibold;
+}
+
+/* Loading Spinner */
+.spinner {
+  @apply animate-spin rounded-full h-8 w-8 border-b-2 border-gold-500;
+}
+
+/* Table Styles */
+.table-header {
+  @apply px-6 py-4 text-left text-xs font-semibold text-gray-500 uppercase tracking-wider;
+}
+
+.table-cell {
+  @apply px-6 py-4 whitespace-nowrap text-sm text-gray-900;
+}
+
+/* Gradient Text */
+.gradient-text {
+  @apply bg-gradient-to-r from-gold-500 to-gold-600 bg-clip-text text-transparent;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 rounded-full;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded-full hover:bg-gray-400;
+}
